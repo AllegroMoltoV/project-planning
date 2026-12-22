@@ -1,5 +1,7 @@
 # Implementation Planning with Independent Review
 
+[![a11v lab](https://a11v.dev/badge.svg)](https://a11v.dev/project-planning)
+
 Turn a change request into a plan that another session can pick up. The plan records dependencies, acceptance checks, review findings and the decision still needed before implementation.
 
 ## Try it
@@ -17,3 +19,11 @@ See the [worked example](skills/project-planning/references/example.md).
 Works in chat with the supplied requirements. Repository inspection, saving a plan and delegating a read-only review depend on the permissions you grant. Without a separate reviewer, the plan identifies the self-review and leaves independent review open. Planning grants no permission to implement. No scripts, credentials or companion skills required.
 
 [MIT license](LICENSE)
+
+---
+
+<img src="https://raw.githubusercontent.com/AllegroMoltoV/a11v-dev/main/site/assets/logo-on-light.svg#gh-light-mode-only" alt="a11v lab" width="120"><img src="https://raw.githubusercontent.com/AllegroMoltoV/a11v-dev/main/site/assets/logo-on-dark.svg#gh-dark-mode-only" alt="a11v lab" width="120">
+
+by [a11v lab](https://a11v.dev/project-planning).
+
+a11v lab のロゴは、このリポジトリのライセンスの対象外です。 / The a11v lab logo is not covered by this repository's license.
