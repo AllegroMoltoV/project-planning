@@ -16,7 +16,7 @@ Recovery: revert the handler change if the previous version remains safe. Otherw
 
 Review: independent reviewer unavailable. Self-review found a risk of trusting client-supplied row IDs. The server must compute access. Independent scrutiny remains open.
 
-Approval: pending. Confirm scope and the review limitation before implementation.
+The agent proposed all pages. The requester has not accepted that proposal. Approval remains pending. Confirm scope and the review limitation before implementation.
 
 ## Resuming after a separate review
 

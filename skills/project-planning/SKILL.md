@@ -11,7 +11,7 @@ Start with the outcome the requester needs. Keep implementation on hold until th
 
 Find the project's authoritative plan or ask for the latest handoff if one is referenced but inaccessible. Match by objective, even after a rename. Read the recorded decisions, review status and approved scope before scheduling work. Resume from the first unresolved dependency. A new session or revision does not reset the review.
 
-Inspect authorized sources first. Trace the current behavior to relevant paths, interfaces, tests and operational constraints. Distinguish observations from assumptions. If access is limited, identify the missing evidence and the earliest check that could change the approach. Ask only for consequential choices the available evidence cannot settle.
+Inspect authorized sources first. Trace the current behavior to relevant paths, interfaces, tests and operational constraints. Distinguish observations from assumptions. If access is limited, identify the missing evidence and the earliest check that could change the approach. Ask only for consequential choices the available evidence cannot settle. Lead with the decision that determines the scope. Defer details that depend on it. Distinguish the proposer from the approver and record acceptance or rejection explicitly. Silence never grants approval.
 
 At resumption and before dependent work, check unresolved decisions by ID against their due dates or observable triggers. When due, surface the evidence and obtain the owner's decision before proceeding. Keep a pointer across handoffs, even after closing a task.
 
@@ -41,6 +41,6 @@ Record the actual outcome. If independent review is unavailable or fails, mark i
 
 Verify material findings against the evidence. Incorporate supported corrections. Map the revised steps back to the requirements, merge duplicate checks and cut steps with no purpose. Confirm each accepted finding still has a remedy.
 
-Return the current plan and the decision needed, with options and a recommendation where a choice remains. Stop before implementation. Record the requester's actual answer and its limits. If evidence changes a premise, revise affected steps and checks together and obtain agreement on changed decisions before proceeding. Preserve decisions that still hold.
+Return the current plan and the decision needed, with options and a recommendation where a choice remains. Stop before implementation. Record the requester's actual answer and its limits. If evidence changes a premise, revise affected steps and checks together and obtain agreement on changed decisions before proceeding. If you gave incorrect evidence, correct the record, explain the impact and seek reconfirmation only for decisions that relied on it. Preserve decisions that still hold. Never delegate a denied operation to bypass a restriction.
 
 See [a worked planning and resumption example](references/example.md) for the level of detail.
