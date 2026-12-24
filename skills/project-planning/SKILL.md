@@ -13,7 +13,11 @@ Find the project's authoritative plan or ask for the latest handoff if one is re
 
 Inspect authorized sources first. Trace the current behavior to relevant paths, interfaces, tests and operational constraints. Distinguish observations from assumptions. If access is limited, identify the missing evidence and the earliest check that could change the approach. Ask only for consequential choices the available evidence cannot settle.
 
+At resumption and before dependent work, check unresolved decisions by ID against their due dates or observable triggers. When due, surface the evidence and obtain the owner's decision before proceeding. Keep a pointer across handoffs, even after closing a task.
+
 ## Build one portable record
+
+Link to the authoritative decision or keep a single entry in the plan. For Confirmed, record the approver, date and evidence. For Provisional, explain the assumption and the test for keeping or withdrawing it. For Open, state the question and missing evidence. Both pending states need an owner and a date or event. On approval, link the outcome to its predecessor and refresh the current specification.
 
 Use the existing planning location when available and writable. Otherwise return the complete record in chat for reuse. Never claim a save without confirmation. Keep one current version with enough detail for a fresh session.
 

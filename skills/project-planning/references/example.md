@@ -6,7 +6,7 @@
 
 Goal: export matching orders visible to the signed-in user. Keep the current CSV columns and permissions. Exclude scheduled delivery.
 
-Decision: export the current page or all matching pages. Recommend all matching pages if the existing download can handle the volume. The requester owns this choice.
+D1 (Open). Before implementing pagination, the requester needs the result of a download capacity check. Decide whether to export the current page or all matching pages. Recommend all matching pages if the existing download can handle the volume. The requester owns this choice.
 
 1. Inspect the list query, export handler and their tests. Check whether filtering happens in the browser. If so, identify a server-side equivalent before proposing query reuse. Check download limits before promising all pages.
 2. Reuse the authorized server query where supported. Apply validated filters inside the user's access scope. Keep pagination only for a page export.
