@@ -16,6 +16,8 @@ See the [worked example](skills/project-planning/references/example.md).
 
 ## Access
 
+Use existing decision IDs when available. A standalone plan can hold the decision table if there is no shared record.
+
 Works in chat with the supplied requirements. Repository inspection, saving a plan and delegating a read-only review depend on the permissions you grant. Without a separate reviewer, the plan identifies the self-review and leaves independent review open. Planning grants no permission to implement. No scripts, credentials or companion skills required.
 
 [MIT license](LICENSE)
